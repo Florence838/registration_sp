@@ -1,0 +1,24 @@
+output_root: ${OUTPUT_ROOT}/registered
+log_file: ${OUTPUT_ROOT}/logs/registration.log
+manifest_name: registration_manifest.csv
+summary_name: registration_summary.json
+working_max_side: 900
+max_features: 16000
+ratio: 0.78
+min_matches: 8
+min_sift_inliers: 8
+min_sift_inlier_fraction: 0.20
+min_registration_score: 0.03
+ransac_threshold: 5.0
+ecc_iterations: 30
+ecc_epsilon: 0.000001
+source_black_threshold: 6
+datasets:
+  - name: example_dataset
+    he_dir: ${DATA_ROOT}/he
+    sp_dir: ${DATA_ROOT}/sp
+    he_suffix: _HE
+    sp_channel: 0
+    sp_z_indices: null
+    assume_same_canvas_coordinates: false
+    extensions: [.tif, .tiff]

@@ -1,0 +1,14 @@
+output_dir: ${OUTPUT_ROOT}/filtered_patches
+patch_size: 224
+stride: 224
+mask_downsample: 8
+core_min_mask_fraction: 0.70
+edge_min_mask_fraction: 0.35
+segmentation:
+  method: otsu_contours
+datasets:
+  - name: example_dataset
+    registered_root: ${OUTPUT_ROOT}/registered/example_dataset
+    registration_manifest: ${OUTPUT_ROOT}/registered/registration_manifest.csv
+    output_dir: ${OUTPUT_ROOT}/filtered_patches/example_dataset
+    sample_aliases: {}

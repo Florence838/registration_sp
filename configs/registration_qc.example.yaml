@@ -1,0 +1,14 @@
+output_dir: ${OUTPUT_ROOT}/registration_qc
+log_file: ${OUTPUT_ROOT}/logs/registration_qc.log
+registration_manifest: ${OUTPUT_ROOT}/registered/registration_manifest.csv
+registered_root: ${OUTPUT_ROOT}/registered
+sp_dir: ${DATA_ROOT}/sp
+downsample: 4
+tile_size: 512
+local_offset_max_px: 64
+datasets:
+  - name: example_dataset
+    he_dir: ${OUTPUT_ROOT}/registered/example_dataset
+    sp_dir: ${DATA_ROOT}/sp
+    sp_channel: 0
+    sp_z_indices: null

@@ -1,0 +1,22 @@
+dataset: example_dataset
+he_dir: ${OUTPUT_ROOT}/registered/example_dataset
+sp_dir: ${DATA_ROOT}/sp
+recursive: false
+he_suffix_regex: _HE_to_CODEX$
+extensions: [.tif, .tiff]
+output_dir: ${OUTPUT_ROOT}/centroid_qc
+log_file: ${OUTPUT_ROOT}/centroid_qc/qc.log
+segmentation_downsample: 3
+sp_channel_axis: C
+sp_channel_index: 0
+sp_z_axis: Z
+sp_z_indices: null
+he_valid_min: 8
+blur_sigma: 1.0
+he_threshold: otsu
+sp_threshold: otsu
+morph_kernel: 3
+min_nucleus_area_ds_px: 5
+max_nucleus_area_ds_px: 1500
+seed_peak_fraction: 0.32
+seed_min_distance_ds_px: 2
